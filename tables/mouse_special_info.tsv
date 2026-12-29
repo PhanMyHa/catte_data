@@ -1,0 +1,11 @@
+[FiledNames]			
+			
+ItemIndex	ItemType	ItemValue	ItemProb
+			
+[Table]			
+1	Coin	600	2000
+2	Rare	300	2000
+3	Cash	200	2000
+4	Cat_Ticket	1	2000
+5	Acc_Ticket	1	1000
+6	Reset_Ticket	1	1000

@@ -1,0 +1,19 @@
+															
+															
+[FiledNames]															
+															
+Index	Product_Image	Product_ID	WeekType	TYPE1	VALUE1	TYPE2	VALUE2	TYPE3	VALUE3	TYPE4	VALUE4	TYPE5	VALUE5	TYPE6	VALUE6
+															
+[Table]															
+1	weekly_lr1	weekly_lr	10	CAT	48	ACC	6506	ACC	6006	Acc_Ticket_S	3	Cash	4000	Rare	10000
+2	weekly_ur1	weekly_ur	10	CAT	41	ACC	5501	ACC	5001	Acc_Ticket	5	Cash	1000	Rare	2000
+3	weekly_sr1	weekly_sr	10	CAT	26	ACC	4501	ACC	4002	Acc_Ticket	1	Cash	400	Rare	1000
+4	weekly_lr2	weekly_lr	11	CAT	51	ACC	6511	ACC	6011	Acc_Ticket_S	3	Cash	4000	Rare	10000
+5	weekly_ur2	weekly_ur	11	CAT	37	ACC	5505	ACC	5003	Acc_Ticket	5	Cash	1000	Rare	2000
+6	weekly_sr2	weekly_sr	11	CAT	27	ACC	4506	ACC	4001	Acc_Ticket	1	Cash	400	Rare	1000
+7	weekly_lr3	weekly_lr	12	CAT	50	ACC	6507	ACC	6007	Acc_Ticket_S	3	Cash	4000	Rare	10000
+8	weekly_ur3	weekly_ur	12	CAT	36	ACC	5502	ACC	5002	Acc_Ticket	5	Cash	1000	Rare	2000
+9	weekly_sr3	weekly_sr	12	CAT	28	ACC	4504	ACC	4002	Acc_Ticket	1	Cash	400	Rare	1000
+10	weekly_lr4	weekly_lr	13	CAT	52	ACC	6512	ACC	6012	Acc_Ticket_S	3	Cash	4000	Rare	10000
+11	weekly_ur4	weekly_ur	13	CAT	35	ACC	5506	ACC	5004	Acc_Ticket	5	Cash	1000	Rare	2000
+12	weekly_sr4	weekly_sr	13	CAT	29	ACC	4503	ACC	4001	Acc_Ticket	1	Cash	400	Rare	1000

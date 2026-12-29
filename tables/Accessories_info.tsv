@@ -1,0 +1,80 @@
+[FiledNames]									
+									
+Acc_Index	Acc_Code	Name_TextKey	Explain_Text_Key	Acc_Type	Acc_Grade	Get_Acc_Rare_Probability	Get_Acc_Cash_Probability	Get_SP_Acc_Ticket_Probability	Gallery_Type
+									
+[Table]									
+1001	Red_Bowtie	21001	31001	neck	D	465	450	0	Acc_01
+1002	Blue_Bowtie	21002	31002	neck	D	465	450	0	Acc_01
+1003	Green_Dotted_Neckerchief	21003	31003	neck	D	465	450	0	Acc_02
+1004	Strawberry_Apron	21004	31004	neck	D	465	450	0	Acc_25
+1501	Tangerine	21501	31501	hat	D	465	450	0	Acc_07
+1502	Apple	21502	31502	hat	D	465	450	0	Acc_07
+1503	Cherry	21503	31503	hat	D	465	450	0	Acc_07
+1504	Peach	21504	31504	hat	D	465	450	0	Acc_25
+2001	Blue_Dotted_Neckerchief	22001	32001	neck	C	380	349	0	Acc_02
+2002	Green_Checkered_Neckerchief	22002	32002	neck	C	380	349	0	Acc_02
+2003	Red_Checkered_Neckerchief	22003	32003	neck	C	380	349	0	Acc_02
+2004	Cute_Shirt	22004	32004	neck	C	390	350	0	Acc_26
+2501	Gentlecat_Red_Silk_Hat	22501	32501	hat	C	380	349	0	Acc_04
+2502	Gentlecat_Blue_Silk_Hat	22502	32502	hat	C	380	349	0	Acc_04
+2503	Cute_Pink_Ribbon	22503	32503	hat	C	380	349	0	Acc_08
+2504	Cute_Blue_Ribbon	22504	32504	hat	C	390	352	0	Acc_26
+3001	Blue_Knitted_Scarf	23001	33001	neck	B	225	230	0	Acc_05
+3002	Red_Knitted_Scarf	23002	33002	neck	B	225	230	0	Acc_06
+3003	Round_Red_Scarf	23003	33003	neck	B	225	230	0	Acc_04
+3004	Sunflower Scarf	23004	33004	neck	B	225	240	0	Acc_27
+3501	Meow_Princess	23501	33501	hat	B	225	230	0	Acc_03
+3502	Blue_Knitted_Beret	23502	33502	hat	B	225	230	0	Acc_05
+3503	Snow Festival Knitted Beret	23503	33503	hat	B	225	230	0	Acc_06
+3504	Heart_Sunglass	23504	33504	hat	B	225	243	0	Acc_27
+4001	Round Blue Scarf	24001	34001	neck	A	111	127	714	Acc_10
+4002	Silky Pink Skirt	24002	34002	neck	A	111	127	714	Acc_08
+4003	Laglan_tea	24003	34003	neck	A	112	128	716	Acc_29
+4004	Silk_Blue_Ribbon	24004	34004	neck	A	112	128	716	Acc_28
+4005	Silk_Red_Ribbon	24005	34005	neck	A	112	128	716	Acc_28
+4501	Meow Prince	24501	34501	hat	A	111	127	714	Acc_03
+4502	Cheeky Red Cap	24502	34502	hat	A	111	127	714	Acc_09
+4503	Naughty Blue Cap	24503	34503	hat	A	111	127	714	Acc_09
+4504	Pretty Red Striped Ribbon	24504	34504	hat	A	111	127	714	Acc_10
+4505	Pretty Blue Striped Ribbon	24505	34505	hat	A	111	127	714	Acc_10
+4506	Cute mouse hat	24506	34506	hat	A	111	127	714	Acc_15
+4507	Straw_Hat	24507	34507	hat	A	112	128	716	Acc_29
+5001	Sea Kitty's Scarf	25001	35001	neck	S	6	16	100	Acc_11
+5002	Snow Festival Hood	25002	35002	neck	S	6	16	100	Acc_12
+5003	Custom Hanbok Scarf	25003	35003	neck	S	7	16	100	Acc_14
+5004	New Year's Hanbok Scarf	25004	35004	neck	S	7	17	100	Acc_14
+5005	Spring_Outing_Dress	25005	35005	neck	S	7	17	162	Acc_30
+5501	Sea Cat Captain's Hat	25501	35501	hat	S	6	16	100	Acc_11
+5502	Fancy Cat Fedora	25502	35502	hat	S	6	16	100	Acc_12
+5503	Spooky Pumpkin Hat	25503	35503	hat	S	6	16	100	Acc_13
+5504	Ta-da! Cat Witch Hat	25504	35504	hat	S	6	16	100	Acc_13
+5505	New Year's Bride	25505	35505	hat	S	6	16	100	Acc_14
+5506	Strict elder of the house	25506	35506	hat	S	7	17	100	Acc_14
+5507	King of the ring fighter cat	25507	35507	hat	S	7	17	100	Acc_15
+5508	Spring_Outing_Beret	25508	35508	hat	S	7	17	162	Acc_30
+6001	Picnic Floral-ribbon Skirt	26001	36001	neck	SS	0	0	0	Acc_16
+6002	Yellow Forsythia Hat	26002	36002	neck	SS	0	0	0	Acc_17
+6003	Yellow Chick Cape	26003	36003	neck	SS	0	0	0	Acc_18
+6004	aristocratic_neck	26004	36004	neck	SS	0	0	0	Acc_21
+6005	Officer_neck	26005	36005	neck	SS	0	0	0	Acc_21
+6006	noblesse_neck	26006	36006	neck	SS	0	0	0	Acc_22
+6007	cupid_neck	26007	36007	neck	SS	0	0	0	Acc_24
+6008	221B_Baker_neck	26008	36008	neck	SS	0	0	0	Acc_19
+6009	Gunfight_O.K_neck	26009	36009	neck	SS	0	0	0	Acc_20
+6010	shower_neck	26010	36010	neck	SS	0	0	0	Acc_23
+6011	Grand_Magician_neck	26011	36011	neck	SS	0	0	0	Acc_31
+6012	hawai_neck	26012	36012	neck	SS	0	0	0	Acc_32
+6013	Marine_neck	26013	36013	neck	SS	0	0	0	Acc_33
+6501	Spring Cutie-cat Hat	26501	36501	hat	SS	0	0	0	Acc_16
+6502	Flower Picnic Hat	26502	36502	hat	SS	0	0	0	Acc_17
+6503	Spring Cutie-cat Skirt	26503	36503	hat	SS	0	0	0	Acc_18
+6504	aristocratic_hat	26504	36504	hat	SS	0	0	0	Acc_21
+6505	Officer_hat	26505	36505	hat	SS	0	0	0	Acc_21
+6506	noblesse_cap	26506	36506	hat	SS	0	0	0	Acc_22
+6507	cupid_hat	26507	36507	hat	SS	0	0	0	Acc_24
+6508	221B_Baker_hat	26508	36508	hat	SS	0	0	0	Acc_19
+6509	Gunfight_O.K_hat	26509	36509	hat	SS	0	0	0	Acc_20
+6510	shower_hat	26510	36510	hat	SS	0	0	0	Acc_23
+6511	Grand_Magician_hat	26511	36511	hat	SS	0	0	0	Acc_31
+6512	hawai_scarf	26512	36512	hat	SS	0	0	0	Acc_32
+6513	Marine_hat	26513	36513	hat	SS	0	0	0	Acc_33

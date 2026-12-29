@@ -1,0 +1,12 @@
+[FiledNames]					
+					
+AttendType	GetItem_Time	ItemType1	ItemCount1	ItemType2	ItemCount2
+					
+[Table]					
+1	60	Cat_Ticket	3		
+2	120	Rare	200		
+3	180	Cash	100		
+4	300	Cat_Ticket	3		
+5	600	Acc_Ticket	1		
+6	600	Cat_Ticket	3	Rare	200
+7	600	Acc_Ticket	1	Cash	100

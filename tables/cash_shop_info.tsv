@@ -1,0 +1,65 @@
+																													
+[				토스 상품 ID																									
+ItemPrimaryKey	ItemTextKey	Product_Image	Product_ID	Toss_ID	BgCate	Cate	BuyLimit	WeekType	DailyReset	Random	TYPE1	VALUE1	TYPE2	VALUE2	TYPE3	VALUE3	TYPE4	VALUE4	TYPE5	VALUE5	TYPE6	VALUE6	BONUS_RATE	PRICE_TYPE	PRICE	PRICE_E	EventType	NEW	BEST
+																													
+[Table]																													
+18	5018	ur_cat1	ur_cat1	ait.0000012666.d0cea464.960bd5e03e.7922068952	Blue	10	1	0	0	0	CAT	36	Rare	2200	Cash	2000	Acc_Ticket	3					500	Money	11000	9.99	0	0	0
+45	5064	random_pack4	random_pack4		Blue	1	1	0	1	4													0	Free	0	0	0	0	0
+40	5063	random_pack2	random_pack2		Blue	1	1	0	1	2													10	Ap	0	0	0	0	0
+38	5042	random_pack	random_pack		Blue	1	1	0	1	1													35	Money	0	0	0	0	1
+55	5068	gem_1	gem_3300	ait.0000012666.bc38745f.2f8801b43e.7922142689	Blue	0	0	0	0	0	Gem	100											0	Money	3300	2.99	0	0	0
+56	5069	gem_2	gem_5500	ait.0000012666.60256129.c6462e34ad.7922191851	Blue	0	0	0	0	0	Gem	170											10	Money	5500	4.99	0	0	0
+57	5070	gem_3	gem_11000	ait.0000012666.ad66d8d9.88cf2bcbc4.7922906203	Blue	0	0	0	0	0	Gem	340											20	Money	11000	9.99	0	0	0
+58	5071	gem_4	gem_33000	ait.0000012666.2747fa96.e236ebc7f7.7923041475	Blue	0	0	0	0	0	Gem	1000											30	Money	33000	29.99	0	0	0
+59	5072	gem_5	gem_55000	ait.0000012666.d2e5226f.0ec147298a.7923762054	Blue	0	0	0	0	0	Gem	1670											40	Money	55000	49.99	0	0	0
+60	5073	gem_6	gem_110000	ait.0000012666.5d8f4100.aeb13c7f80.7923818479	Blue	0	0	0	0	0	Gem	3340											50	Money	110000	99.99	0	0	0
+67	5080	auto_merge_D1	auto_merge_d1		Red	2	0	0	0	0	Auto_Merge	1200											0	Ads	0	0	0	0	0
+61	5074	auto_merge_D1	auto_merge_d1		Red	2	0	0	0	0	Auto_Merge	3600											0	Gem	30	30	0	1	0
+39	5043	ads_pass_3	ads_pass_3	ait.0000012666.78f194b6.2dfd0bba7b.7925866160	Red	2	0	0	0	0	Ads_Pass	3											65	Money	1100	0.99	0	1	0
+62	5075	auto_merge_D3	auto_merge_d3_v2	ait.0000012666.c1858abb.2424114762.7925892142	Red	2	0	0	0	0	Auto_Merge	259200	Cash	300	Rare	300							25	Money	1100	0.99	0	1	0
+27	5032	new_buff_day3	new_buff_day3	ait.0000012666.a9614c43.53070ff340.7924031371	Red	2	0	0	0	0	Buff_Pass	3											75	Money	1100	0.99	0	0	0
+26	5082	ads_pass_allday	ads_pass_allday	ait.0000012666.7567ab68.23b075aa02.7924131876	Blue	2	1	0	0	0	Ads_Pass_Allday	1	Rare	750	Cash	750	Acc_Ticket	1	Cat_Ticket	1			70	Money	5500	4.99	0	0	1
+64	5077	auto_merge_allday	auto_merge_allday	ait.0000012666.c00e2ce6.9cd18c2f9c.7924247131	Blue	2	1	0	0	0	Auto_Merge_Allday	1	Cash	2500	Rare	2500	Acc_Ticket	3	Cat_Ticket	10			35	Money	5500	4.99	0	1	1
+51	5065	buff_day30	buff_day30	ait.0000012666.a2fc79a8.8cc8fcc0aa.7924299645	Blue	2	0	0	0	0	Buff_Pass	30											80	Money	11000	9.99	0	1	0
+28	5031	daily_limit_sunday	daily_limit_sunday	ait.0000012666.e3c9f384.56c1e3aad3.7924611423	Blue	2	1	1	1	0	Cash	600	Coin	300000	Acc_Ticket	4	Cat_Ticket	10	Gem	100			90	Money	1100	0.99	0	0	0
+29	5025	daily_limit_monday	daily_limit_monday	ait.0000012666.94441434.f8cb39488e.7924687478	Blue	2	1	2	1	0	Cash	600	Coin	300000	Acc_Ticket	4	Cat_Ticket	10	Gem	100			90	Money	1100	0.99	0	0	0
+30	5026	daily_limit_tuesday	daily_limit_tuesday	ait.0000012666.189d4a9e.a2a7f21a7e.7924725043	Blue	2	1	3	1	0	Rare	1200	Coin	300000	Acc_Ticket	4	Cat_Ticket	10	Gem	100			90	Money	1100	0.99	0	0	0
+31	5027	daily_limit_wednesday	daily_limit_wednesday	ait.0000012666.0d80ea91.60f3ab4cfd.7924753388	Blue	2	1	4	1	0	Cash	600	Coin	300000	Acc_Ticket	4	Cat_Ticket	10	Gem	100			90	Money	1100	0.99	0	0	0
+32	5028	daily_limit_thursday	daily_limit_thursday	ait.0000012666.5f3f876e.6644abed83.7924789696	Blue	2	1	5	1	0	Rare	1200	Coin	300000	Acc_Ticket	4	Cat_Ticket	10	Gem	100			90	Money	1100	0.99	0	0	0
+33	5029	daily_limit_friday	daily_limit_friday	ait.0000012666.e1713105.21cce5ab59.7925347254	Blue	2	1	6	1	0	Cash	600	Coin	300000	Acc_Ticket	4	Cat_Ticket	10	Gem	100			90	Money	1100	0.99	0	0	0
+34	5030	daily_limit_saturday	daily_limit_saturday	ait.0000012666.a107e5e9.36b20d2243.7925388447	Blue	2	1	7	1	0	Rare	600	Coin	300000	Acc_Ticket	4	Cat_Ticket	10	Gem	100			90	Money	1100	0.99	0	0	0
+66	5079	cat_name_5	cat_name_5	ait.0000012666.1a4b3827.7baa530523.7925443837	Blue	2	0	0	0	0	Cat_Rename_Ticket	5											50	Money	1100	0.99	0	1	1
+15	5015	beginner1	beginner1		Blue	3	1	0	0	0	Cash	1500	Rare	1500	Coin	300000	Cat_Ticket	3					50	Gem	100	100	0	0	0
+16	5016	beginner2	beginner2		Blue	3	1	0	0	0	Cash	2500	Rare	2500	Coin	500000	Cat_Ticket	12					50	Gem	170	170	0	0	1
+17	5017	beginner3	beginner3		Blue	3	1	0	0	0	Cash	5500	Rare	5000	Coin	1000000	Cat_Ticket	24					50	Gem	340	340	0	0	0
+6	5006	cash_coin1	cash_coin1		Blue	4	0	0	0	0	Cash	3000											0	Gem	100	100	0	0	0
+7	5007	cash_coin2	cash_coin2		Blue	4	0	0	0	0	Cash	9900											0	Gem	330	330	0	0	0
+8	5008	cash_coin3	cash_coin3		Blue	4	0	0	0	0	Cash	30000											0	Gem	1000	1000	0	0	0
+9	5009	rare_coin1	rare_coin1		Blue	4	0	0	0	0	Rare	6000											0	Gem	100	100	0	0	0
+10	5010	rare_coin2	rare_coin2		Blue	4	0	0	0	0	Rare	19800											0	Gem	330	330	0	0	0
+11	5011	rare_coin3	rare_coin3		Blue	4	0	0	0	0	Rare	60000											0	Gem	1000	1000	0	0	0
+12	5012	coin1	coin1		Blue	4	0	0	0	0	Coin	300000											0	Gem	100	100	0	0	0
+13	5013	coin2	coin2		Blue	4	0	0	0	0	Coin	990000											0	Gem	330	330	0	0	0
+14	5014	coin3	coin3		Blue	4	0	0	0	0	Coin	3000000											0	Gem	1000	1000	0	0	0
+49	40	rare_cat40	rare_cat40		Blue	5	1	0	1	0	CAT	40											0	Mileage	10000	10000	0	0	1
+50	720	cat_ticket_ur	cat_ticket_ur		Blue	5	1	0	1	0	Cat_Ticket_UR	1											0	Mileage	10000	10000	0	0	1
+25	711	cat_ticket_lv10	cat_ticket_lv10		Blue	5	1	0	1	0	Cat_Ticket_Lv10	1											0	Mileage	5000	5000	0	0	0
+19	5019	reset_ticket	reset_ticket		Blue	5	0	0	0	0	Reset_Ticket	1											0	Mileage	2000	2000	0	0	0
+20	5022	acc_ticket	acc_ticket		Blue	5	3	0	1	0	Acc_Ticket	1											0	Mileage	1500	1500	0	0	0
+21	5023	cat_ticket	cat_ticket		Blue	5	5	0	1	0	Cat_Ticket	1											0	Mileage	500	500	0	0	0
+22	5020	cash_coin1	cash_coin1		Blue	5	0	0	0	0	Cash	200											0	Mileage	200	200	0	0	0
+23	5021	rare_coin1	rare_coin1		Blue	5	0	0	0	0	Rare	200											0	Mileage	100	100	0	0	0
+24	5081	Roulette_ticket1	Roulette_ticket1		Blue	5	5	0	1	0	Roulette_Ticket	1											0	Mileage	500	500	0		
+52	5086	weekly_lr1	weekly_lr	ait.0000012666.22dd0593.4321bc65a2.7925610984	Blue	6	1	10	7	0	CAT	40											60	Money	33000	29.99	0	1	0
+53	5085	weekly_ur1	weekly_ur	ait.0000012666.22dd0593.05dfedfde7.7925671015	Blue	6	1	10	7	0	CAT	40											60	Money	11000	9.99	0	1	0
+54	5066	weekly_sr1	weekly_sr	ait.0000012666.22dd0593.dbeacbe252.7925691409	Blue	6	1	10	7	0	CAT	40											60	Money	3300	2.99	0	1	0
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+					 																								

@@ -1,0 +1,82 @@
+[FiledNames]																					
+																					
+Deco_Idx	Deco_Type	Name_Key	Explain_Key	Image_Name	Buy_Type	Buy_Price	Reward_ID	Guardian_Exp	Cat_Exp	Currency_Inc	Cat_Exp_Inc	Star_Count	Cat_X	Cat_Y	Grade_R	Grade_SR	Grade_UR	Grade_LR	Cat_Cooltime	Reward_Cooltime	Set_Type
+																					
+[Table]																					
+1001001	0	15001	16001	shop_playroom_wall1	Cash	1050				200	70	1	0	0	0	0	0	0	0	0	
+1001002	0	15002	16002	shop_playroom_wall2	Cash	3150				600	210	3	0	0	0	0	0	0	0	0	Deco_Set_1
+1001003	0	15003	16003	shop_playroom_wall3	Cash	4200				800	280	4	0	0	0	0	0	0	0	0	Deco_Set_2
+1001004	0	15007	16007	shop_playroom_wall4	Gem	175				1000	350	5	0	0	0	0	0	0	0	0	Deco_Set_3
+1001005	0	15008	16008	shop_playroom_wall5	Gem	175				1000	350	5	0	0	0	0	0	0	0	0	Deco_Set_4
+1001006	0	15011	16011	shop_playroom_wall6	Cash	2100				400	140	2	0	0	0	0	0	0	0	0	
+1001007	0	15012	16012	shop_playroom_wall7	Gem	175				1000	350	5	0	0	0	0	0	0	0	0	Deco_Set_5
+1001501	0	15004	16004	shop_playroom_floor1	Cash	1050				200	70	1	0	0	0	0	0	0	0	0	
+1001502	0	15005	16005	shop_playroom_floor2	Cash	3150				600	210	3	0	0	0	0	0	0	0	0	Deco_Set_1
+1001503	0	15006	16006	shop_playroom_floor3	Cash	4200				800	280	4	0	0	0	0	0	0	0	0	Deco_Set_2
+1001504	0	15009	16009	shop_playroom_floor4	Gem	175				1000	350	5	0	0	0	0	0	0	0	0	Deco_Set_3
+1001505	0	15010	16010	shop_playroom_floor5	Gem	175				1000	350	5	0	0	0	0	0	0	0	0	Deco_Set_4
+1001506	0	15013	16013	shop_playroom_floor6	Cash	2100				400	140	2	0	0	0	0	0	0	0	0	
+1001507	0	15014	16014	shop_playroom_floor7	Gem	175				1000	350	5	0	0	0	0	0	0	0	0	Deco_Set_5
+1002004	1	11004	12004	playroom_furniture_ap_1_3	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002005	1	11005	12005	playroom_furniture_ap_1_2	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002006	1	11006	12006	playroom_furniture_ap_1_1	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002010	1	11010	12010	playroom_furniture_ap_2_1	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002011	1	11011	12011	playroom_furniture_ap_2_2	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002012	1	11012	12012	playroom_furniture_ap_2_3	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002001	1	11001	12001	playroom_furniture3_1	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002002	1	11002	12002	playroom_furniture3_2	Cash	2100	80100	2	10			2	0	0	1	1	0	0	10	140	Deco_Set_1
+1002003	1	11003	12003	playroom_furniture3_3	Cash	3150	80100	2	15			3	0	0	1	1	1	0	10	160	Deco_Set_2
+1002007	1	11007	12007	playroom_furniture2_1	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	Deco_Set_1
+1002008	1	11008	12008	playroom_furniture2_2	Cash	2100	80100	2	10			2	0	0	1	1	0	0	10	140	Deco_Set_2
+1002009	1	11009	12009	playroom_furniture2_3	Cash	3150	80100	2	15			3	0	0	1	1	1	0	10	160	
+1002013	1	11013	12013	playroom_furniture4_1	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	
+1002014	1	11014	12014	playroom_furniture4_2	Cash	2100	80100	2	10			2	0	0	1	1	0	0	10	140	
+1002015	1	11015	12015	playroom_furniture4_3	Cash	3150	80100	2	15			3	0	0	1	1	1	0	10	160	
+1002016	1	11016	12016	playroom_furniture9_1	Cash	1050	80100	2	5			1	0	0	1	0	0	0	10	120	Deco_Set_1
+1002017	1	11017	12017	playroom_furniture9_2	Cash	2100	80100	2	10			2	0	0	1	1	0	0	10	140	
+1002018	1	11018	12018	playroom_furniture9_3	Cash	3150	80100	2	15			3	0	0	1	1	1	0	10	160	Deco_Set_2
+1002019	1	11019	12019	playroom_furniture5_1	Cash	2100	80100	2	10			2	0	0	1	1	0	0	10	140	
+1002020	1	11020	12020	playroom_furniture5_2	Cash	3150	80100	2	15			3	0	0	1	1	1	0	10	160	Deco_Set_2
+1002021	1	11021	12021	playroom_furniture5_3	Cash	4200	80100	2	20			4	0	0	1	1	1	1	10	180	
+1002022	1	11022	12022	playroom_furniture7_1	Cash	2100	80100	2	10			2	0	0	1	1	0	0	10	140	
+1002023	1	11023	12023	playroom_furniture7_2	Cash	3150	80100	2	15			3	0	0	1	1	1	0	10	160	Deco_Set_1
+1002024	1	11024	12024	playroom_furniture7_3	Cash	4200	80100	2	20			4	0	0	1	1	1	1	10	180	
+1002025	1	11025	12025	playroom_furniture10_1	Cash	3150	80100	2	15			3	-85	-5	1	1	1	0	10	160	Deco_Set_2
+1002026	1	11026	12026	playroom_furniture10_2	Cash	3150	80100	2	15			3	75	-30	1	1	1	0	10	160	
+1002028	1	11028	12028	playroom_furniture_set3_3	Gem	175	80100	2	15			5	0	0	1	1	1	0	10	160	Deco_Set_3
+1002027	1	11027	12027	playroom_furniture10_3	Cash	4200	80100	2	20			4	65	120	1	1	1	1	10	180	Deco_Set_1
+1002029	1	11029	12029	playroom_furniture_set3_4	Gem	175	80100	2	25			5	0	20	1	1	1	1	10	200	Deco_Set_3
+1002030	1	11030	12030	playroom_furniture_set3_5	Gem	175	80100	2	25			5	0	15	1	1	1	1	10	200	Deco_Set_3
+1002031	1	11031	12031	playroom_furniture_set3_7	Gem	175	80100	2	25			5	5	-75	1	1	1	1	10	200	Deco_Set_3
+1002032	1	11032	12032	playroom_furniture_set3_8	Gem	175	80100	2	25			5	30	-20	1	1	1	1	10	200	Deco_Set_3
+1002033	1	11033	12033	playroom_furniture_set4_2	Gem	175	80100	2	25			5	0	0	1	1	1	1	10	200	Deco_Set_4
+1002034	1	11034	12034	playroom_furniture_set4_3	Gem	175	80100	2	25			5	0	15	1	1	1	1	10	200	Deco_Set_4
+1002035	1	11035	12035	playroom_furniture_set4_6	Gem	175	80100	2	25			5	-25	75	1	1	1	1	10	200	Deco_Set_4
+1002036	1	11036	12036	playroom_furniture_set4_8	Gem	175	80100	2	25			5	20	-30	1	1	1	1	10	200	Deco_Set_4
+1002037	1	11037	12037	playroom_furniture_set5_1	Gem	175	80100	2	25			5	0	-30	1	1	1	1	10	200	Deco_Set_5
+1002038	1	11038	12038	playroom_furniture_set5_2	Gem	175	80100	2	25			5	0	-15	1	1	1	1	10	200	Deco_Set_5
+1002039	1	11039	12039	playroom_furniture_set5_6	Gem	175	80100	2	25			5	0	105	1	1	1	1	10	200	Deco_Set_5
+1002040	1	11040	12040	playroom_furniture_set5_7	Gem	175	80100	2	25			5	0	0	1	1	1	1	10	200	Deco_Set_5
+1003001	2	13001	14001	playroom_furniture_ap_3_1	Cash	1050	0			120	70	1	0	0	0	0	0	0	0	0	
+1003002	2	13002	14002	playroom_furniture_ap_3_2	Cash	1050	0			120	70	1	0	0	0	0	0	0	0	0	
+1003003	2	13003	14003	playroom_furniture_ap_3_3	Cash	1050	0			120	70	1	0	0	0	0	0	0	0	0	
+1003004	2	13004	14004	playroom_furniture6_1	Cash	2100	0			240	140	2	0	0	0	0	0	0	0	0	
+1003005	2	13005	14005	playroom_furniture6_2	Cash	3150	0			360	210	3	0	0	0	0	0	0	0	0	Deco_Set_2
+1003006	2	13006	14006	playroom_furniture6_3	Cash	4200	0			480	280	4	0	0	0	0	0	0	0	0	Deco_Set_1
+1003007	2	13007	14007	playroom_furniture1_1	Cash	2100	0			240	140	2	0	0	0	0	0	0	0	0	
+1003008	2	13008	14008	playroom_furniture1_2	Cash	3150	0			360	210	3	0	0	0	0	0	0	0	0	Deco_Set_2
+1003009	2	13009	14009	playroom_furniture1_3	Cash	4200	0			480	280	4	0	0	0	0	0	0	0	0	Deco_Set_1
+1003010	2	13010	14010	playroom_furniture8_1	Cash	2100	0			240	140	2	0	0	0	0	0	0	0	0	Deco_Set_1
+1003011	2	13011	14011	playroom_furniture8_2	Cash	3150	0			360	210	3	0	0	0	0	0	0	0	0	
+1003012	2	13012	14012	playroom_furniture8_3	Cash	4200	0			480	280	4	0	0	0	0	0	0	0	0	Deco_Set_2
+1003013	2	13013	14013	playroom_furniture_set3_1	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_3
+1003014	2	13014	14014	playroom_furniture_set3_2	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_3
+1003015	2	13015	14015	playroom_furniture_set3_6	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_3
+1003016	2	13016	14016	playroom_furniture_set4_1	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_4
+1003017	2	13017	14017	playroom_furniture_set4_4	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_4
+1003018	2	13018	14018	playroom_furniture_set4_5	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_4
+1003019	2	13019	14019	playroom_furniture_set4_7	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_4
+1003020	2	13020	14020	playroom_furniture_set5_3	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_5
+1003021	2	13021	14021	playroom_furniture_set5_4	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_5
+1003022	2	13022	14022	playroom_furniture_set5_5	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_5
+1003023	2	13023	14023	playroom_furniture_set5_8	Gem	175	0			600	350	5	0	0	0	0	0	0	0	0	Deco_Set_5

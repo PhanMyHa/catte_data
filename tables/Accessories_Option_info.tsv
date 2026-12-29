@@ -1,0 +1,14 @@
+[FiledNames]				
+				
+Acc_Index	Acc_Op_Type	Acc_Grade	Op_Min	Op_Max
+				
+[Table]				
+1	STAT	D	6	10
+2	STAT	C	11	20
+3	STAT	B	31	40
+4	STAT	A	51	60
+5	STAT	S	71	80
+6	STAT	SS	101	120
+7	BUFF	A	1000	3000
+8	BUFF	S	2	6
+9	BUFF	SS	12	20

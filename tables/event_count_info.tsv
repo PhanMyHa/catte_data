@@ -1,0 +1,11 @@
+[FiledNames]						
+						
+Event_Idx	Event_Content	Event_Type	Event_Item_Value	Event_Item_Max_Volume	START_DATE	END_DATE
+						
+[Table]						
+1	Care	1	1	5	20200122	20200229
+2	Quest	1	1	5	20200122	20200229
+3	Contents	1	1	5	20200122	20200229
+4	Ad	1	1	5	20200122	20200229
+5	Playtime	1	1	5	20200122	20200229
+6	Mouse	1	1	5	20200122	20200229

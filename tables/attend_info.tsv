@@ -1,0 +1,19 @@
+[FiledNames]				
+				
+AttendType	ItemType1	ItemCount1	ItemType2	ItemCount2
+				
+[Table]				
+1	Coin	20000		
+2	Cat_Ticket	5		
+3	Rare	400		
+4	Cash	200		
+5	Cat_Ticket	10		
+6	Acc_Ticket	5		
+7	Acc_Ticket_S	1	Cash	300
+1	Coin	10000		
+2	Cat_Ticket	10		
+3	Acc_Ticket	10		
+4	Rare	1000		
+5	Cash	1000		
+6	Cat_Ticket	20		
+7	Cat_Ticket_SR	1	Cash	500

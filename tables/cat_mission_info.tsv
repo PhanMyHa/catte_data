@@ -1,0 +1,9 @@
+[FiledNames]				
+				
+Mission_Index	Name_TextKey	Mission_Type	Mission_Count	Reward
+				
+[Table]				
+1	1200	Work	2	100
+2	1201	Contest	3	100
+3	1202	Care	5	100
+4	1203	Play	10	100

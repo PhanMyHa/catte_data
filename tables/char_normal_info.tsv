@@ -1,0 +1,15 @@
+[FiledNames]												
+												
+Char_Grade	Char_Code	TextKey	Explain_Text_Key	Get_Gold	Get_Gold_Type	Get_Gold_Time	Get_Merge_Exp	Get_New_Cat_Coin	Get_New_Cat_Cash	BUY_CAT	BUY_INCREASE_CAT	Gallery_Type
+												
+[Table]												
+1	CAT_01	1	10001	1	0	5	10	0	0	1000	120	Normal_Cat_03
+2	CAT_02	2	10002	2	0	5	20	100	50	2000	120	Normal_Cat_02
+3	CAT_03	3	10003	4	0	5	30	200	50	4000	120	Normal_Cat_02
+4	CAT_04	4	10004	8	0	5	40	400	50	8000	120	Normal_Cat_02
+5	CAT_05	5	10005	16	0	5	50	800	50	16000	120	Normal_Cat_01
+6	CAT_06	6	10006	32	0	5	60	1600	50	32000	120	Normal_Cat_03
+7	CAT_07	7	10007	64	0	5	70	3200	50	64000	120	Normal_Cat_02
+8	CAT_08	8	10008	128	0	5	80	6400	50	128000	120	Normal_Cat_03
+9	CAT_09	9	10009	256	0	5	90	12800	50	0	0	Normal_Cat_03
+10	CAT_10	10	10010	512	0	5	100	25600	50	0	0	Normal_Cat_01

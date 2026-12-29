@@ -1,0 +1,10 @@
+[FiledNames]																		
+																		
+Post_Idx	Post_Title_Key	Post_Title_Key(주석)	TYPE1	VALUE1	TYPE2	VALUE2	TYPE3	VALUE3	TYPE4	VALUE4	TYPE5	VALUE5	TYPE6	VALUE6	START_DATE	END_DATE	EVENT_TYPE	EVENT_VALUE
+																		
+[Table]																		
+1	90000	튜토리얼 보상	Rare	100	Cash	100												
+3	90002	튜토리얼2 보상	Cat_Ticket	3	Acc_Ticket	2	Cat_Rename_Ticket	1									TUTORIAL	TUTO_TYPE_RARE_CAT_FIRST
+5	90005	초보 집사 졸업 선물	Cash	100	Rare	100	Auto_Merge	1800									TUTORIAL	TUTO_TYPE_GALLERY
+27	90006	업데이트 보상	Cash	100	Rare	200	Cat_Ticket	3	Acc_Ticket	1	Cat_Rename_Ticket	1	Roulette_Ticket	5	20200908	20201231	GIFT	
+28	90007	긴급 업데이트 보상	Cash	100	Rare	200	Cat_Ticket	3	Acc_Ticket	1	Roulette_Ticket	5			20200915	20201231	GIFT	

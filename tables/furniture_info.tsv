@@ -1,0 +1,13 @@
+[FiledNames]							
+							
+furniture_Index	furniture_Code	Name_TextKey	Explain_TextKey	Price_Type	Price	Produce_Type	Gallery_Type
+							
+[Table]							
+0	furniture_1_1	501	6001	Coin	10000	Rare	Furniture_01
+1	furniture_1_2	502	6002	Rare	1000	Cash	Furniture_01
+2	furniture_1_3	503	6003	Cash	1000	Acc_Ticket	Furniture_01
+3	furniture_1_4	504	6004	Cash	1000	Cat_Ticket	Furniture_01
+4	furniture_2_1	505	6005	Coin	1000000	Rare	Furniture_02
+5	furniture_2_2	506	6006	Rare	10000	Cash	Furniture_02
+6	furniture_2_3	507	6007	Cash	10000	Acc_Ticket	Furniture_02
+7	furniture_2_4	508	6008	Cash	10000	Cat_Ticket	Furniture_02

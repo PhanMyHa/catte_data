@@ -1,0 +1,8 @@
+[FiledNames]							
+							
+Work_Index	Slot_Index	Work_Type	Name_Key	Spine_Skin	Work_Time	Break_Time	Main_Stat
+							
+[Table]							
+0	100	Hospital	3233	bg1	21600	21600	Stat_Int
+1	101	Cafe	3234	bg2	21600	21600	Stat_Charm
+2	102	Gym	3235	bg4	21600	21600	Stat_Health

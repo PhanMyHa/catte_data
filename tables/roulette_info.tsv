@@ -1,0 +1,11 @@
+Item_Index	Item_Type	Item_Value	Free_Prob	Ticket_Prob
+1	Coin	1000	6455	3910
+2	Rare	200	1000	2000
+3	Cash	100	1000	2000
+4	Cat_Ticket	1	500	1000
+5	Gem	50	45	90
+6	Coin	3000	745	490
+7	Rare	600	100	200
+8	Cash	300	100	200
+9	Acc_Ticket	1	50	100
+10	Gem	150	5	10

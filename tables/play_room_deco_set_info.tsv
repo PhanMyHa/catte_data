@@ -1,0 +1,10 @@
+[FiledNames]							
+							
+Deco_Set_Idx	Set_Type	Name_Key	Explain_Key	Image_Name	Buy_Type	Buy_Price	Sale_Rate
+							
+[Table]							
+1	Deco_Set_1	17001	18001	deco_set_1	Cash	2000	15
+2	Deco_Set_2	17002	18002	deco_set_2	Cash	2000	15
+3	Deco_Set_3	17003	18003	deco_set_3	Gem	2000	15
+4	Deco_Set_4	17004	18004	deco_set_4	Gem	2000	15
+5	Deco_Set_5	17005	18005	deco_set_5	Gem	2000	15

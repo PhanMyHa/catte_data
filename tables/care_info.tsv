@@ -1,0 +1,17 @@
+[FiledNames]									
+									
+Care_Index	Care_Type	Care_Code	Name_TextKey	Account_TextKey	Buy_Type	Price	Exp_Normal	Exp_Different	Exp_Right
+									
+[Table]									
+1	Hungry	Cat_Feed	601	60001	Rare	100	50	25	100
+2	Dirty	Cat_Shampoo	602	60002	Rare	100	50	25	100
+3	Sick	Cat_Tonic	603	60003	Rare	100	50	25	100
+4	Bored	Toy_Fishing	604	60004	Rare	100	50	25	100
+11	Hungry	Fish_Steak	605	60005	Cash	50	150	75	300
+12	Dirty	Bubble_Bath	606	60006	Cash	50	150	75	300
+13	Sick	Medical_Testing	607	60007	Cash	50	150	75	300
+14	Bored	Maze_Hunt	608	60008	Cash	50	150	75	300
+21	Hungry	Fish_Steak	609	60009	Cash	10	10	5	15
+22	Dirty	Bubble_Bath	610	60010	Cash	10	10	5	15
+23	Sick	Medical_Testing	611	60011	Cash	10	10	5	15
+24	Bored	Maze_Hunt	612	60012	Cash	10	10	5	15

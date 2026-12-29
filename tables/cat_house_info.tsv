@@ -1,0 +1,19 @@
+[FiledNames]							
+							
+House_Index	House_Code	Name_TextKey	Explain_TextKey	Price	Price_Type	St_Type	Gallery_Type
+							
+[Table]							
+1	house_1_1	401	40001	0	Rare	Stat_Health	House_01
+2	house_1_2	402	40002	1000	Rare	Stat_Health	House_01
+3	house_1_3	403	40003	2000	Rare	Stat_Charm	House_01
+4	house_1_4	404	40004	4000	Rare	Stat_Int	House_01
+5	house_1_5	405	40005	8000	Rare	Stat_Health	House_01
+6	house_1_6	406	40006	16000	Rare	Stat_Charm	House_01
+7	house_1_7	407	40007	32000	Rare	Stat_Int	House_01
+8	house_2_1	408	40008	64000	Rare	Stat_Health	House_02
+9	house_2_2	409	40009	128000	Rare	Stat_Health	House_02
+10	house_2_3	410	40010	256000	Rare	Stat_Charm	House_02
+11	house_2_4	411	40011	512000	Rare	Stat_Int	House_02
+12	house_2_5	412	40012	1024000	Rare	Stat_Health	House_02
+13	house_2_6	413	40013	2048000	Rare	Stat_Charm	House_02
+14	house_2_7	414	40014	4096000	Rare	Stat_Int	House_02

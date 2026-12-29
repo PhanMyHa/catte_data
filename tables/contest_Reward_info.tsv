@@ -1,0 +1,10 @@
+[FiledNames]												
+												
+Contest_Rank	Rank_Start	Rank_End	TYPE1	VALUE1	TYPE2	VALUE2	TYPE3	VALUE3	TYPE4	VALUE4	VALUE2_PLUS	VALUE3_PLUS
+												
+[Table]												
+1	1	1	Trophy	100	Rare	20	Cash	10	Cat_Exp	20	3	1
+2	2	2	Trophy	75	Rare	16	Cash	8	Cat_Exp	16	2	0
+3	3	3	Trophy	50	Rare	12	Cash	6	Cat_Exp	12	1	0
+4	4	10	Trophy	25	Rare	8	Cash	4	Cat_Exp	8	0	0
+5	11	99	Trophy	0	Rare	4	Cash	2	Cat_Exp	4	0	0

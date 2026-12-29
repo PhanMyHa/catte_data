@@ -1,0 +1,12 @@
+[FiledNames]						
+						
+Event_Idx	Currency_Type	Event_Num	Event_Type1	Event_Value1	START_DATE	END_DATE
+						
+[Table]						
+1	Acc_Ticket_S	1	1	50	20200123	20200229
+2	Rare	300	1	5	20200123	20200229
+3	Cash	150	1	5	20200123	20200229
+4	Cat_Ticket	3	1	10	20200123	20200229
+5	Acc_Ticket	1	1	20	20200123	20200229
+6	Reset_Ticket	1	1	30	20200123	20200229
+7	Gem	50	1	50	20200123	20200229
