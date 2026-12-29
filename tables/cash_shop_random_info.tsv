@@ -3,23 +3,23 @@
 ItemPrimaryKey	Product_ID	Toss_ID	Currency_Type	Probability	TYPE1	VALUE1	TYPE2	VALUE2	TYPE3	VALUE3	TYPE4	VALUE4	TYPE5	VALUE5	TYPE6	VALUE6	PRICE	PRICE_E
 																		
 [Table]																		
-1	new_random_money_pack1	ait.0000012666.ab953a48.65958e2bb3.8512223536	Money	790	Cash	5000	Rare	7000	Cat_Ticket	10	Acc_Ticket	10					11000	9.99
-2	new_random_money_pack2	ait.0000012666.7256dbe0.cde38f41ed.8512252734	Money	790	Cash	9500	Rare	9500	Acc_Ticket_S	1							11000	9.99
-3	new_random_money_pack6	ait.0000012666.5a87c83d.02672318de.8512283260	Money	790	Cash	4000	Rare	3500	Acc_Ticket	3							5500	4.99
-4	new_random_money_pack7	ait.0000012666.8290957f.2a99b6eebe.8512308867	Money	790	Cash	1500	Rare	3500	Acc_Ticket	2							3300	2.99
-5	new_random_money_pack8	ait.0000012666.6390f037.056268047c.8512377298	Money	790	Cash	300	Rare	600	Acc_Ticket	1							1100	0.99
-6	new_random_ticket_pack1	ait.0000012666.882296e5.5e8d64b304.8512622216	Money	790	Cat_Ticket	10	Acc_Ticket	15	Cash	4000	Rare	3000					11000	9.99
-7	new_random_ticket_pack2	ait.0000012666.a3c0249e.f19534223b.8512661878	Money	790	Acc_Ticket	4	Acc_Ticket_S	6	Cash	4000	Rare	3500					11000	9.99
-8	new_random_ticket_pack6	ait.0000012666.b7a5065e.8d06341323.8512698490	Money	790	Cat_Ticket	4	Acc_Ticket	8	Cash	1500	Rare	2000					5500	4.99
-9	new_random_ticket_pack7	ait.0000012666.2624f245.907020a529.8513050205	Money	790	Acc_Ticket	3	Cash	1500	Rare	2500							3300	2.99
-10	new_random_ticket_pack8	ait.0000012666.962ff5ff.2598d87958.8513084658	Money	790	Acc_Ticket	2	Cash	200	Rare	300							1100	0.99
-11	new_random_ur_cat_pack6	ait.0000012666.ffd9fc76.16443d78c8.8513125077	Money	300	CAT	33	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
-12	new_random_ur_cat_pack7	ait.0000012666.7431c8a7.c3d62d559f.8513153772	Money	300	CAT	34	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
-13	new_random_ur_cat_pack8	ait.0000012666.2008d79a.ec0ddb95e3.8513190259	Money	300	CAT	35	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
-14	new_random_ur_cat_pack9	ait.0000012666.681ff5c1.1f259775d0.8513221290	Money	300	CAT	37	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
-15	new_random_ur_cat_pack10	ait.0000012666.4701f63c.ef0d637a7a.8513245901	Money	300	CAT	38	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
-16	new_random_ss_acc_hat_pack1	ait.0000012666.9bb5283b.b470b3c69b.8513277484	Money	300	ACC	6503	Cash	300	Rare	300							11000	9.99
-17	new_random_ss_acc_neck_pack1	ait.0000012666.5a6a2c24.d097df33cb.8513299698	Money	300	ACC	6003	Cash	300	Rare	300							11000	9.99
+1	new_random_money_pack1		Money	790	Cash	5000	Rare	7000	Cat_Ticket	10	Acc_Ticket	10					11000	9.99
+2	new_random_money_pack2		Money	790	Cash	9500	Rare	9500	Acc_Ticket_S	1							11000	9.99
+3	new_random_money_pack6		Money	790	Cash	4000	Rare	3500	Acc_Ticket	3							5500	4.99
+4	new_random_money_pack7		Money	790	Cash	1500	Rare	3500	Acc_Ticket	2							3300	2.99
+5	new_random_money_pack8		Money	790	Cash	300	Rare	600	Acc_Ticket	1							1100	0.99
+6	new_random_ticket_pack1		Money	790	Cat_Ticket	10	Acc_Ticket	15	Cash	4000	Rare	3000					11000	9.99
+7	new_random_ticket_pack2		Money	790	Acc_Ticket	4	Acc_Ticket_S	6	Cash	4000	Rare	3500					11000	9.99
+8	new_random_ticket_pack6		Money	790	Cat_Ticket	4	Acc_Ticket	8	Cash	1500	Rare	2000					5500	4.99
+9	new_random_ticket_pack7		Money	790	Acc_Ticket	3	Cash	1500	Rare	2500							3300	2.99
+10	new_random_ticket_pack8		Money	790	Acc_Ticket	2	Cash	200	Rare	300							1100	0.99
+11	new_random_ur_cat_pack6		Money	300	CAT	33	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
+12	new_random_ur_cat_pack7		Money	300	CAT	34	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
+13	new_random_ur_cat_pack8		Money	300	CAT	35	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
+14	new_random_ur_cat_pack9		Money	300	CAT	37	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
+15	new_random_ur_cat_pack10		Money	300	CAT	38	Acc_Ticket_S	2	Cash	5500	Rare	5000					11000	9.99
+16	new_random_ss_acc_hat_pack1		Money	300	ACC	6503	Cash	300	Rare	300							11000	9.99
+17	new_random_ss_acc_neck_pack1		Money	300	ACC	6003	Cash	300	Rare	300							11000	9.99
 18	cash_random_Ap_1		Ap	1000	CAT	53											135000	135000
 19	cash_random_Ap_2		Ap	1000	ACC	6013											65000	65000
 20	cash_random_Ap_3		Ap	1000	ACC	6513											65000	65000
