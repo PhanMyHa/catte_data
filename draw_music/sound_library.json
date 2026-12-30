@@ -1,0 +1,2179 @@
+[
+  {
+    "id": "cat_voice_1",
+    "category": "animal",
+    "name": "Mochi",
+    "name_vi": "Mèo 1",
+    "icon": "icon_cat_project/cats/cat_voice_1.webp",
+    "color": "#E89E09",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_1_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_1_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_1_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_2",
+    "category": "animal",
+    "name": "Ginger",
+    "name_vi": "Mèo 2",
+    "icon": "icon_cat_project/cats/cat_voice_2.webp",
+    "color": "#33312B",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_2_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_2_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_2_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_3",
+    "category": "animal",
+    "name": "Oreo",
+    "name_vi": "Mèo 3",
+    "icon": "icon_cat_project/cats/cat_voice_3.webp",
+    "color": "#D4F6F2",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_3_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_3_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_3_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_4",
+    "category": "animal",
+    "name": "Smokey",
+    "name_vi": "Mèo 4",
+    "icon": "icon_cat_project/cats/cat_voice_4.webp",
+    "color": "#4CD9E8",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_4_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_4_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_4_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_5",
+    "category": "animal",
+    "name": "Snowball",
+    "name_vi": "Mèo 5",
+    "icon": "icon_cat_project/cats/cat_voice_5.webp",
+    "color": "#00939F",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_5_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_5_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_5_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_6",
+    "category": "animal",
+    "name": "Pumpkin",
+    "name_vi": "Mèo 6",
+    "icon": "icon_cat_project/cats/cat_voice_6.webp",
+    "color": "#8277DB",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_6_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_6_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_6_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_7",
+    "category": "animal",
+    "name": "Shadow",
+    "name_vi": "Mèo 7",
+    "icon": "icon_cat_project/cats/cat_voice_7.webp",
+    "color": "#9B4D44",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_7_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_7_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_7_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_8",
+    "category": "animal",
+    "name": "Cookie",
+    "name_vi": "Mèo 8",
+    "icon": "icon_cat_project/cats/cat_voice_8.webp",
+    "color": "#67BDBD",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_8_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_8_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_8_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_9",
+    "category": "animal",
+    "name": "Caramel",
+    "name_vi": "Mèo 9",
+    "icon": "icon_cat_project/cats/cat_voice_9.webp",
+    "color": "#F4BE82",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_9_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_9_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_9_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_10",
+    "category": "animal",
+    "name": "Peanut",
+    "name_vi": "Mèo 10",
+    "icon": "icon_cat_project/cats/cat_voice_10.webp",
+    "color": "#8BC34A",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_10_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_10_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_10_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_11",
+    "category": "animal",
+    "name": "Muffin",
+    "name_vi": "Mèo 11",
+    "icon": "icon_cat_project/cats/cat_voice_11.webp",
+    "color": "#FFD59B",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_11_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_11_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_11_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_12",
+    "category": "animal",
+    "name": "Coco",
+    "name_vi": "Mèo 12",
+    "icon": "icon_cat_project/cats/cat_voice_12.webp",
+    "color": "#85BEE8",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_12_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_12_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_12_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_13",
+    "category": "animal",
+    "name": "Marshmallow",
+    "name_vi": "Mèo 13",
+    "icon": "icon_cat_project/cats/cat_voice_13.webp",
+    "color": "#C1F3D6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_13_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_13_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_13_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_14",
+    "category": "animal",
+    "name": "Tiger",
+    "name_vi": "Mèo 14",
+    "icon": "icon_cat_project/cats/cat_voice_14.webp",
+    "color": "#5B8C3A",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_14_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_14_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_14_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_15",
+    "category": "animal",
+    "name": "Panda",
+    "name_vi": "Mèo 15",
+    "icon": "icon_cat_project/cats/cat_voice_15.webp",
+    "color": "#9AAE3B",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_15_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_15_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_15_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_16",
+    "category": "animal",
+    "name": "Sunny",
+    "name_vi": "Mèo 16",
+    "icon": "icon_cat_project/cats/cat_voice_16.webp",
+    "color": "#C9A227",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_16_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_16_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_16_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_17",
+    "category": "animal",
+    "name": "Luna",
+    "name_vi": "Mèo 17",
+    "icon": "icon_cat_project/cats/cat_voice_17.webp",
+    "color": "#3F7CC4",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_17_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_17_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_17_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_18",
+    "category": "animal",
+    "name": "Milky",
+    "name_vi": "Mèo 18",
+    "icon": "icon_cat_project/cats/cat_voice_18.webp",
+    "color": "#EE8A3C",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_18_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_18_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_18_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_19",
+    "category": "animal",
+    "name": "Pepper",
+    "name_vi": "Mèo 19",
+    "icon": "icon_cat_project/cats/cat_voice_19.webp",
+    "color": "#8C5E9E",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_19_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_19_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_19_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_20",
+    "category": "animal",
+    "name": "Honey",
+    "name_vi": "Mèo 20",
+    "icon": "icon_cat_project/cats/cat_voice_20.webp",
+    "color": "#3D3A4E",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_20_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_20_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_20_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_21",
+    "category": "animal",
+    "name": "Biscuit",
+    "name_vi": "Mèo 21",
+    "icon": "icon_cat_project/cats/cat_voice_21.webp",
+    "color": "#C66339",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_21_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_21_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_21_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_22",
+    "category": "animal",
+    "name": "Cloud",
+    "name_vi": "Mèo 22",
+    "icon": "icon_cat_project/cats/cat_voice_22.webp",
+    "color": "#39C68C",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_22_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_22_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_22_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_23",
+    "category": "animal",
+    "name": "Fluffy",
+    "name_vi": "Mèo 23",
+    "icon": "icon_cat_project/cats/cat_voice_23.webp",
+    "color": "#B539C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_23_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_23_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_23_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_24",
+    "category": "animal",
+    "name": "Chubby",
+    "name_vi": "Mèo 24",
+    "icon": "icon_cat_project/cats/cat_voice_24.webp",
+    "color": "#ADC639",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_24_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_24_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_24_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_25",
+    "category": "animal",
+    "name": "Grumpy",
+    "name_vi": "Mèo 25",
+    "icon": "icon_cat_project/cats/cat_voice_25.webp",
+    "color": "#3984C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_25_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_25_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_25_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_26",
+    "category": "animal",
+    "name": "Sleepy",
+    "name_vi": "Mèo 26",
+    "icon": "icon_cat_project/cats/cat_voice_26.webp",
+    "color": "#C6395B",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_26_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_26_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_26_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_27",
+    "category": "animal",
+    "name": "Happy",
+    "name_vi": "Mèo 27",
+    "icon": "icon_cat_project/cats/cat_voice_27.webp",
+    "color": "#39C640",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_27_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_27_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_27_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_29",
+    "category": "animal",
+    "name": "Shy",
+    "name_vi": "Mèo 29",
+    "icon": "icon_cat_project/cats/cat_voice_29.webp",
+    "color": "#C69239",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_29_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_29_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_29_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_30",
+    "category": "animal",
+    "name": "Silly",
+    "name_vi": "Mèo 30",
+    "icon": "icon_cat_project/cats/cat_voice_30.webp",
+    "color": "#39C6BB",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_30_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_30_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_30_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_31",
+    "category": "animal",
+    "name": "Curious",
+    "name_vi": "Mèo 31",
+    "icon": "icon_cat_project/cats/cat_voice_31.webp",
+    "color": "#C639A7",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_31_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_31_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_31_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_32",
+    "category": "animal",
+    "name": "Sassy",
+    "name_vi": "Mèo 32",
+    "icon": "icon_cat_project/cats/cat_voice_32.webp",
+    "color": "#7EC639",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_32_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_32_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_32_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_34",
+    "category": "animal",
+    "name": "Boba",
+    "name_vi": "Mèo 34",
+    "icon": "icon_cat_project/cats/cat_voice_34.webp",
+    "color": "#C64639",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_34_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_34_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_34_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_35",
+    "category": "animal",
+    "name": "Peach",
+    "name_vi": "Mèo 35",
+    "icon": "icon_cat_project/cats/cat_voice_35.webp",
+    "color": "#39C66F",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_35_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_35_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_35_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_36",
+    "category": "animal",
+    "name": "Toffee",
+    "name_vi": "Mèo 36",
+    "icon": "icon_cat_project/cats/cat_voice_36.webp",
+    "color": "#9839C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_36_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_36_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_36_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_37",
+    "category": "animal",
+    "name": "Maple",
+    "name_vi": "Mèo 37",
+    "icon": "icon_cat_project/cats/cat_voice_37.webp",
+    "color": "#C6C139",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_37_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_37_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_37_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_40",
+    "category": "animal",
+    "name": "Ash",
+    "name_vi": "Mèo 40",
+    "icon": "icon_cat_project/cats/cat_voice_40.webp",
+    "color": "#4FC639",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_40_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_40_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_40_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_41",
+    "category": "animal",
+    "name": "Misty",
+    "name_vi": "Mèo 41",
+    "icon": "icon_cat_project/cats/cat_voice_41.webp",
+    "color": "#4C39C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_41_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_41_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_41_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_42",
+    "category": "animal",
+    "name": "Patches",
+    "name_vi": "Mèo 42",
+    "icon": "icon_cat_project/cats/cat_voice_42.webp",
+    "color": "#C67539",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_42_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_42_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_42_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_43",
+    "category": "animal",
+    "name": "Calico",
+    "name_vi": "Mèo 43",
+    "icon": "icon_cat_project/cats/cat_voice_43.webp",
+    "color": "#39C69E",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_43_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_43_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_43_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_46",
+    "category": "animal",
+    "name": "Tuxedo",
+    "name_vi": "Mèo 46",
+    "icon": "icon_cat_project/cats/cat_voice_46.webp",
+    "color": "#3972C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_46_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_46_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_46_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_48",
+    "category": "animal",
+    "name": "Garfield",
+    "name_vi": "Mèo 48",
+    "icon": "icon_cat_project/cats/cat_voice_48.webp",
+    "color": "#39C652",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_48_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_48_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_48_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_49",
+    "category": "animal",
+    "name": "Neko",
+    "name_vi": "Mèo 49",
+    "icon": "icon_cat_project/cats/cat_voice_49.webp",
+    "color": "#7B39C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_49_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_49_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_49_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_50",
+    "category": "animal",
+    "name": "Pudding",
+    "name_vi": "Mèo 50",
+    "icon": "icon_cat_project/cats/cat_voice_50.webp",
+    "color": "#C6A439",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_50_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_50_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_50_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_51",
+    "category": "animal",
+    "name": "Cinnamon",
+    "name_vi": "Mèo 51",
+    "icon": "icon_cat_project/cats/cat_voice_51.webp",
+    "color": "#39BEC6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_51_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_51_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_51_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_52",
+    "category": "animal",
+    "name": "Velvet",
+    "name_vi": "Mèo 52",
+    "icon": "icon_cat_project/cats/cat_voice_52.webp",
+    "color": "#C63995",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_52_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_52_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_52_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_55",
+    "category": "animal",
+    "name": "Royal",
+    "name_vi": "Mèo 55",
+    "icon": "icon_cat_project/cats/cat_voice_55.webp",
+    "color": "#3943C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_55_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_55_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_55_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_56",
+    "category": "animal",
+    "name": "Lucky",
+    "name_vi": "Mèo 56",
+    "icon": "icon_cat_project/cats/cat_voice_56.webp",
+    "color": "#C65839",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_56_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_56_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_56_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_voice_57",
+    "category": "animal",
+    "name": "Dreamy",
+    "name_vi": "Mèo 57",
+    "icon": "icon_cat_project/cats/cat_voice_57.webp",
+    "color": "#39C681",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_voice_57_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_57_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_voice_57_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_1",
+    "category": "animal",
+    "name": "Mimi",
+    "name_vi": "Mèo con 1",
+    "icon": "icon_cat_project/cats/cat_kitten_1.webp",
+    "color": "#A6307F",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_1_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_1_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_1_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_2",
+    "category": "animal",
+    "name": "Momo",
+    "name_vi": "Mèo con 2",
+    "icon": "icon_cat_project/cats/cat_kitten_2.webp",
+    "color": "#ED2A1D",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_2_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_2_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_2_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_3",
+    "category": "animal",
+    "name": "Kiki",
+    "name_vi": "Mèo con 3",
+    "icon": "icon_cat_project/cats/cat_kitten_3.webp",
+    "color": "#B5ED1D",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_3_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_3_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_3_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_4",
+    "category": "animal",
+    "name": "Lulu",
+    "name_vi": "Mèo con 4",
+    "icon": "icon_cat_project/cats/cat_kitten_4.webp",
+    "color": "#20B62A",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_4_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_4_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_4_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_5",
+    "category": "animal",
+    "name": "Nini",
+    "name_vi": "Mèo con 5",
+    "icon": "icon_cat_project/cats/cat_kitten_5.webp",
+    "color": "#8E4CF0",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_5_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_5_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_5_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_6",
+    "category": "animal",
+    "name": "Bibi",
+    "name_vi": "Mèo con 6",
+    "icon": "icon_cat_project/cats/cat_kitten_6.webp",
+    "color": "#ED1DA7",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_6_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_6_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_6_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_7",
+    "category": "animal",
+    "name": "Titi",
+    "name_vi": "Mèo con 7",
+    "icon": "icon_cat_project/cats/cat_kitten_7.webp",
+    "color": "#C569D3",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_7_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_7_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_7_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_8",
+    "category": "animal",
+    "name": "Pipi",
+    "name_vi": "Mèo con 8",
+    "icon": "icon_cat_project/cats/cat_kitten_8.webp",
+    "color": "#A69630",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_8_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_8_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_8_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_9",
+    "category": "animal",
+    "name": "Yuki",
+    "name_vi": "Mèo con 9",
+    "icon": "icon_cat_project/cats/cat_kitten_9.webp",
+    "color": "#7F30A6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_9_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_9_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_9_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_10",
+    "category": "animal",
+    "name": "Tofu",
+    "name_vi": "Mèo con 10",
+    "icon": "icon_cat_project/cats/cat_kitten_10.webp",
+    "color": "#1028C6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_10_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_10_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_10_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_11",
+    "category": "animal",
+    "name": "Bean",
+    "name_vi": "Mèo con 11",
+    "icon": "icon_cat_project/cats/cat_kitten_11.webp",
+    "color": "#4CF078",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_11_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_11_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_11_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_12",
+    "category": "animal",
+    "name": "Jelly",
+    "name_vi": "Mèo con 12",
+    "icon": "icon_cat_project/cats/cat_kitten_12.webp",
+    "color": "#83F04C",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_12_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_12_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_12_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_13",
+    "category": "animal",
+    "name": "Dango",
+    "name_vi": "Mèo con 13",
+    "icon": "icon_cat_project/cats/cat_kitten_13.webp",
+    "color": "#B51DED",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_13_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_13_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_13_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_14",
+    "category": "animal",
+    "name": "Choco",
+    "name_vi": "Mèo con 14",
+    "icon": "icon_cat_project/cats/cat_kitten_14.webp",
+    "color": "#C61028",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_14_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_14_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_14_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_15",
+    "category": "animal",
+    "name": "Miso",
+    "name_vi": "Mèo con 15",
+    "icon": "icon_cat_project/cats/cat_kitten_15.webp",
+    "color": "#B620A2",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_15_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_15_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_15_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_16",
+    "category": "animal",
+    "name": "Kiwi",
+    "name_vi": "Mèo con 16",
+    "icon": "icon_cat_project/cats/cat_kitten_16.webp",
+    "color": "#1D54ED",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_16_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_16_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_16_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_17",
+    "category": "animal",
+    "name": "Berry",
+    "name_vi": "Mèo con 17",
+    "icon": "icon_cat_project/cats/cat_kitten_17.webp",
+    "color": "#E25AE2",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_17_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_17_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_17_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_18",
+    "category": "animal",
+    "name": "Bubble",
+    "name_vi": "Mèo con 18",
+    "icon": "icon_cat_project/cats/cat_kitten_18.webp",
+    "color": "#AC5AE2",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_18_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_18_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_18_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_19",
+    "category": "animal",
+    "name": "Pixie",
+    "name_vi": "Mèo con 19",
+    "icon": "icon_cat_project/cats/cat_kitten_19.webp",
+    "color": "#6620B6",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_19_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_19_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_19_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_kitten_20",
+    "category": "animal",
+    "name": "Tiny",
+    "name_vi": "Mèo con 20",
+    "icon": "icon_cat_project/cats/cat_kitten_20.webp",
+    "color": "#C6107D",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_kitten_20_a.ogg",
+        "base_hz": 320.24
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_20_b.ogg",
+        "base_hz": 479.82
+      },
+      {
+        "path": "sound_effects/animals/cat_kitten_20_c.ogg",
+        "base_hz": 718.92
+      }
+    ]
+  },
+  {
+    "id": "cat_oiia",
+    "category": "animal",
+    "name": "OIIA Cat",
+    "name_vi": "Mèo OIIA",
+    "icon": "icon_cat_project/cats/cat_oiia.webp",
+    "color": "#FF5FA2",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/animals/cat_oiia.ogg",
+        "base_hz": 528.02,
+        "segments": [
+          7260,
+          4620,
+          4840,
+          9240,
+          4400,
+          4400,
+          4180,
+          5060,
+          4400,
+          4840,
+          9240,
+          4180
+        ],
+        "segment_hz": [
+          493.72,
+          520.78,
+          528.02,
+          547.02,
+          528.02,
+          481.22,
+          463.62,
+          531.71,
+          531.71,
+          528.02,
+          550.98,
+          531.71
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat_meow",
+    "category": "animal",
+    "name": "Classic Meow",
+    "name_vi": "Mèo kêu",
+    "icon": "icon_cat_project/cats/cat_meow.webp",
+    "color": "#7E1DED",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/pets/cat_meow_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "kitten_meow",
+    "category": "animal",
+    "name": "Baby Meow",
+    "name_vi": "Mèo con kêu",
+    "icon": "icon_cat_project/cats/kitten_meow.webp",
+    "color": "#755AE2",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/pets/kitten_meow_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "cat_purr",
+    "category": "animal",
+    "name": "Cozy Purr",
+    "name_vi": "Mèo rừ rừ",
+    "icon": "icon_cat_project/cats/cat_purr.webp",
+    "color": "#1DED54",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/pets/cat_purr_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "cat_hiss",
+    "category": "animal",
+    "name": "Angry Hiss",
+    "name_vi": "Mèo khè",
+    "icon": "icon_cat_project/cats/cat_hiss.webp",
+    "color": "#ED1D7E",
+    "group": "Cats",
+    "files": [
+      {
+        "path": "sound_effects/pets/cat_hiss_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "dog_bark",
+    "category": "animal",
+    "name": "Dog Bark",
+    "name_vi": "Chó sủa",
+    "icon": "icon_cat_project/dogs/dog_bark.webp",
+    "color": "#ED1DED",
+    "group": "Dogs",
+    "files": [
+      {
+        "path": "sound_effects/pets/dog_bark_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "puppy_bark",
+    "category": "animal",
+    "name": "Puppy Bark",
+    "name_vi": "Cún sủa",
+    "icon": "icon_cat_project/dogs/puppy_bark.webp",
+    "color": "#C54CF0",
+    "group": "Dogs",
+    "files": [
+      {
+        "path": "sound_effects/pets/puppy_bark_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "dog_growl",
+    "category": "animal",
+    "name": "Dog Growl",
+    "name_vi": "Chó gầm gừ",
+    "icon": "icon_cat_project/dogs/dog_growl.webp",
+    "color": "#9610C6",
+    "group": "Dogs",
+    "files": [
+      {
+        "path": "sound_effects/pets/dog_growl_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "dog_whine",
+    "category": "animal",
+    "name": "Dog Whine",
+    "name_vi": "Chó rên",
+    "icon": "icon_cat_project/dogs/dog_whine.webp",
+    "color": "#ED1DC3",
+    "group": "Dogs",
+    "files": [
+      {
+        "path": "sound_effects/pets/dog_whine_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "cow_moo",
+    "category": "animal",
+    "name": "Cow",
+    "name_vi": "Bò",
+    "icon": "icon_cat_project/farm/cow_moo.webp",
+    "color": "#5A87E2",
+    "group": "Farm",
+    "files": [
+      {
+        "path": "sound_effects/farm/cow_moo_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "pig_oink",
+    "category": "animal",
+    "name": "Pig",
+    "name_vi": "Heo",
+    "icon": "icon_cat_project/farm/pig_oink.webp",
+    "color": "#E25AC7",
+    "group": "Farm",
+    "files": [
+      {
+        "path": "sound_effects/farm/pig_oink_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "sheep_baa",
+    "category": "animal",
+    "name": "Sheep",
+    "name_vi": "Cừu",
+    "icon": "icon_cat_project/farm/sheep_baa.webp",
+    "color": "#C62810",
+    "group": "Farm",
+    "files": [
+      {
+        "path": "sound_effects/farm/sheep_baa_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "chicken_cluck",
+    "category": "animal",
+    "name": "Chicken",
+    "name_vi": "Gà",
+    "icon": "icon_cat_project/farm/chicken_cluck.webp",
+    "color": "#C610C6",
+    "group": "Farm",
+    "files": [
+      {
+        "path": "sound_effects/farm/chicken_cluck_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "horse_neigh",
+    "category": "animal",
+    "name": "Horse Neigh",
+    "name_vi": "Ngựa hí",
+    "icon": "icon_cat_project/farm/horse_neigh.webp",
+    "color": "#1DED1D",
+    "group": "Farm",
+    "files": [
+      {
+        "path": "sound_effects/farm/horse_neigh_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "horse_gallop",
+    "category": "animal",
+    "name": "Horse Gallop",
+    "name_vi": "Ngựa phi",
+    "icon": "icon_cat_project/farm/horse_gallop.webp",
+    "color": "#B67020",
+    "group": "Farm",
+    "files": [
+      {
+        "path": "sound_effects/farm/horse_gallop_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "lion_roar",
+    "category": "animal",
+    "name": "Lion",
+    "name_vi": "Sư tử",
+    "icon": "icon_cat_project/wild/lion_roar.webp",
+    "color": "#1D99ED",
+    "group": "Wild",
+    "files": [
+      {
+        "path": "sound_effects/wild/lion_roar_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "bear_roar",
+    "category": "animal",
+    "name": "Bear",
+    "name_vi": "Gấu",
+    "icon": "icon_cat_project/wild/bear_roar.webp",
+    "color": "#ED1D62",
+    "group": "Wild",
+    "files": [
+      {
+        "path": "sound_effects/wild/bear_roar_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "elephant_trumpet",
+    "category": "animal",
+    "name": "Elephant",
+    "name_vi": "Voi",
+    "icon": "icon_cat_project/wild/elephant_trumpet.webp",
+    "color": "#1DEDA7",
+    "group": "Wild",
+    "files": [
+      {
+        "path": "sound_effects/wild/elephant_trumpet_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "monkey_chatter",
+    "category": "animal",
+    "name": "Monkey",
+    "name_vi": "Khỉ",
+    "icon": "icon_cat_project/wild/monkey_chatter.webp",
+    "color": "#1D1DED",
+    "group": "Wild",
+    "files": [
+      {
+        "path": "sound_effects/wild/monkey_chatter_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "wolf_howl",
+    "category": "animal",
+    "name": "Wolf",
+    "name_vi": "Sói",
+    "icon": "icon_cat_project/wild/wolf_howl.webp",
+    "color": "#203EB6",
+    "group": "Wild",
+    "files": [
+      {
+        "path": "sound_effects/wild/wolf_howl_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "songbird_chirp",
+    "category": "animal",
+    "name": "Songbird",
+    "name_vi": "Chim hót",
+    "icon": "icon_cat_project/birds/songbird_chirp.webp",
+    "color": "#C6BA10",
+    "group": "Birds",
+    "files": [
+      {
+        "path": "sound_effects/birds/songbird_chirp_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "owl_hoot",
+    "category": "animal",
+    "name": "Owl",
+    "name_vi": "Cú",
+    "icon": "icon_cat_project/birds/owl_hoot.webp",
+    "color": "#A6307F",
+    "group": "Birds",
+    "files": [
+      {
+        "path": "sound_effects/birds/owl_hoot_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "crow_caw",
+    "category": "animal",
+    "name": "Crow",
+    "name_vi": "Quạ",
+    "icon": "icon_cat_project/birds/crow_caw.webp",
+    "color": "#ED2A1D",
+    "group": "Birds",
+    "files": [
+      {
+        "path": "sound_effects/birds/crow_caw_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "eagle_screech",
+    "category": "animal",
+    "name": "Eagle",
+    "name_vi": "Đại bàng",
+    "icon": "icon_cat_project/birds/eagle_screech.webp",
+    "color": "#B5ED1D",
+    "group": "Birds",
+    "files": [
+      {
+        "path": "sound_effects/birds/eagle_screech_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "frog_croak",
+    "category": "animal",
+    "name": "Frog",
+    "name_vi": "Ếch",
+    "icon": "icon_cat_project/nature/frog_croak.webp",
+    "color": "#20B62A",
+    "group": "Nature",
+    "files": [
+      {
+        "path": "sound_effects/critters/frog_croak_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "bee_buzz",
+    "category": "animal",
+    "name": "Bee",
+    "name_vi": "Ong",
+    "icon": "icon_cat_project/nature/bee_buzz.webp",
+    "color": "#8E4CF0",
+    "group": "Nature",
+    "files": [
+      {
+        "path": "sound_effects/critters/bee_buzz_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "snake_hiss",
+    "category": "animal",
+    "name": "Snake",
+    "name_vi": "Rắn",
+    "icon": "icon_cat_project/nature/snake_hiss.webp",
+    "color": "#ED1DA7",
+    "group": "Nature",
+    "files": [
+      {
+        "path": "sound_effects/critters/snake_hiss_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "dolphin_click",
+    "category": "animal",
+    "name": "Dolphin",
+    "name_vi": "Cá heo",
+    "icon": "icon_cat_project/ocean/dolphin_click.webp",
+    "color": "#C569D3",
+    "group": "Ocean",
+    "files": [
+      {
+        "path": "sound_effects/sea/dolphin_click_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "whale_song",
+    "category": "animal",
+    "name": "Whale",
+    "name_vi": "Cá voi",
+    "icon": "icon_cat_project/ocean/whale_song.webp",
+    "color": "#A69630",
+    "group": "Ocean",
+    "files": [
+      {
+        "path": "sound_effects/sea/whale_song_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "cute_creature",
+    "category": "animal",
+    "name": "Cute Creature",
+    "name_vi": "Quái dễ thương",
+    "icon": "icon_cat_project/monsters/cute_creature.webp",
+    "color": "#7F30A6",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/cute_creature_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "dragon_roar",
+    "category": "animal",
+    "name": "Dragon Roar",
+    "name_vi": "Rồng gầm",
+    "icon": "icon_cat_project/monsters/dragon_roar.webp",
+    "color": "#1028C6",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/dragon_roar_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "dragon_wings",
+    "category": "animal",
+    "name": "Dragon Wings",
+    "name_vi": "Rồng vỗ cánh",
+    "icon": "icon_cat_project/monsters/dragon_wings.webp",
+    "color": "#4CF078",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/dragon_wings_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "goblin_laugh",
+    "category": "animal",
+    "name": "Goblin Laugh",
+    "name_vi": "Yêu tinh cười",
+    "icon": "icon_cat_project/monsters/goblin_laugh.webp",
+    "color": "#83F04C",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/goblin_laugh_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "orc_grunt",
+    "category": "animal",
+    "name": "Orc",
+    "name_vi": "Quỷ lùn",
+    "icon": "icon_cat_project/monsters/orc_grunt.webp",
+    "color": "#B51DED",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/orc_grunt_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "zombie_groan",
+    "category": "animal",
+    "name": "Zombie",
+    "name_vi": "Thây ma",
+    "icon": "icon_cat_project/monsters/zombie_groan.webp",
+    "color": "#C61028",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/zombie_groan_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "slime_move",
+    "category": "animal",
+    "name": "Slime",
+    "name_vi": "Chất nhờn",
+    "icon": "icon_cat_project/monsters/slime_move.webp",
+    "color": "#B620A2",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/slime_move_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "monster_attack",
+    "category": "animal",
+    "name": "Monster Attack",
+    "name_vi": "Quái tấn công",
+    "icon": "icon_cat_project/monsters/monster_attack.webp",
+    "color": "#1D54ED",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/monster_attack_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "monster_hurt",
+    "category": "animal",
+    "name": "Monster Hurt",
+    "name_vi": "Quái bị đau",
+    "icon": "icon_cat_project/monsters/monster_hurt.webp",
+    "color": "#E25AE2",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/monster_hurt_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  },
+  {
+    "id": "monster_death",
+    "category": "animal",
+    "name": "Monster Death",
+    "name_vi": "Quái gục ngã",
+    "icon": "icon_cat_project/monsters/monster_death.webp",
+    "color": "#AC5AE2",
+    "group": "Monsters",
+    "files": [
+      {
+        "path": "sound_effects/monsters/monster_death_01.ogg",
+        "base_hz": 369.99
+      }
+    ]
+  }
+]

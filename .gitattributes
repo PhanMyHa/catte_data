@@ -1,1 +1,3 @@
 *.tsv -text
+# Không đưa vào file zip bảng dữ liệu mà game tải lúc mở
+/draw_music export-ignore
